@@ -77,7 +77,7 @@ projet1/
 5. **Accéder à l'application**
    Ouvrir le navigateur et aller sur :
    '''
-   http://localhost/Projet1/index.php
+   http://localhost/projet1_securite/index.php
 
    '''
 
