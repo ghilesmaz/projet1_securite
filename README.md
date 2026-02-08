@@ -1,6 +1,6 @@
 # Formulaire d'identification sécurisé
 
-##Description
+***Description***
 
 Projet réalisé dans le cadre du cours de **Sécurité des systèmes d'informations** - Session 1 - 2025/2026  
 **Université Paris 8** - **Professeur : Christophe Villeneuve**
@@ -12,7 +12,7 @@ Application web de connexion sécurisée avec système de gestion des utilisateu
 ## Informations techniques
 
 ### Technologies utilisées
-- **PHP** 8.x (langage backend)
+- **PHP** (langage backend)
 - **HTML5** (structure des pages)
 - **CSS3** (design et animations)
 - **JSON** (stockage des données utilisateurs)
@@ -48,15 +48,14 @@ projet1/
 - **Serveur web** avec PHP 8.0 ou supérieur
   - XAMPP (Windows/Mac/Linux)
   - WAMP (Windows)
-  - MAMP (Mac)
-  - LAMP (Linux)
+
 - **Navigateur web**  Chrome ou Firefox
 
 ### Étapes d'installation
 
 1. **Télécharger ou cloner le projet**
    '''bash
-   git clone [URL_DU_REPOSITORY]
+   git clone https://github.com/ghilesmaz/projet1_securite.git
    '''
    Ou télécharger les fichiers manuellement depuis GitHub.
 
